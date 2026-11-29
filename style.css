@@ -1,0 +1,55 @@
+body{
+  font-family: Arial,sans-serif;
+  background: repeating-linear-gradient(to right, rgb(29, 3, 121), rgba(56, 35, 248, 0.952),rgb(20, 3, 119));
+  margin: 0;
+  padding: 0; 
+  text-align: center;
+   }
+
+  header{
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    }
+
+    header .img {
+      width: 200px;     
+  height: auto;     
+  border-radius: 15px; 
+}
+    
+
+      button{
+     padding:10px 20px;
+     font-size: 16px;
+     cursor: pointer;
+     margin-top: 20px;
+    }
+
+    button {
+      background-color: rgba(56, 35, 248, 0.952);
+      color: rgb(252, 252, 252);
+      padding: 15px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      box-shadow:0 0 10px rgba(0,0,0,0.5);
+      transition: 0.3s;
+      margin-top: 20px;
+    }
+
+    button:hover {
+      box-shadow: 0 0 20px rgba(0,0,0,0.7);
+      color: aqua;
+      }
+     
+  main {
+    color: white;
+  }
+  footer {
+    color: aqua;
+  }
+      
+
+  
+    
